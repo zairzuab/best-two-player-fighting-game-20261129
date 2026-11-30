@@ -1,3 +1,7 @@
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/zairzuab/best-two-player-fighting-game-20261129/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/zairzuab/best-two-player-fighting-game-20261129/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+
 # EMBER CLASH
 
 A two-player fighting game for the make.fun bounty
@@ -50,3 +54,5 @@ static server — ES modules need http, not `file://`).
 
 `1-fight.png` (cover), `2-title.png`, `3-special.png`, `4-ko.png` — real
 renders of the game's own code in headless Chrome.
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200).
